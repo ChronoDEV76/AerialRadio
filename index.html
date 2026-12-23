@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AerialRadio — A music-friendly aerial screensaver for Kodi</title>
+<meta name="description" content="Explore AerialRadio, an experimental Kodi screensaver for Raspberry Pi 4. Watch silent aerial scenes while music plays. Check compatibility and build the beta.">
+<link rel="canonical" href="https://chronodev76.github.io/AerialRadio/">
+<meta property="og:title" content="AerialRadio — Aerial landscapes for your music">
+<meta property="og:description" content="Turn your TV into a living painting with your favourite music. Explore the experimental Radio Mode for Kodi.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chronodev76.github.io/AerialRadio/">
+<meta property="og:image" content="https://chronodev76.github.io/AerialRadio/highlands1672.webp">
+<meta property="og:image:alt" content="An illustrated turquoise river winding through volcanic mountains at sunset">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="scenes.js" defer></script>
+</head>
+<body id="home">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><img src="mark.svg" width="38" height="36" alt="">AerialRadio</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="links">Menu ☰</button>
+<nav id="links" aria-label="Main"><a href="#radio">Radio Mode</a><a href="#how">How It Works</a><a href="#compatibility">Compatibility</a><a href="#community">Community</a></nav>
+<a class="git" aria-label="View on GitHub" href="https://github.com/ChronoDEV76/AerialRadio"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.9 2.8 1.4 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6a4.7 4.7 0 0 1 1.3-3.2c-.1-.3-.6-1.6.1-3.3 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 3 .1 3.3a4.7 4.7 0 0 1 1.3 3.2c0 4.7-2.8 5.7-5.5 6 .5.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>View on GitHub <span aria-hidden="true">↗</span></a>
+</div></header>
+<main id="main">
+<section class="hero" aria-label="AerialRadio introduction">
+<img id="land" src="highlands1672.webp" srcset="highlands840.webp 840w, highlands1672.webp 1672w" sizes="100vw" fetchpriority="high" alt="Illustration of a glacial river winding through Icelandic mountains at sunset">
+<div class="wrap intro">
+<p class="tag"><i></i> Kodi screensaver &nbsp; / &nbsp; Experimental beta</p>
+<h1>Turn your TV into a<br>living painting with<br>your <em>favourite music.</em></h1>
+<p class="lead">Beautiful aerial landscapes while your favourite music keeps playing.</p>
+<div class="actions"><a class="btn" href="#install">Installation Guide <span aria-hidden="true">→</span></a><a class="explore" href="#radio">Explore Radio Mode <span aria-hidden="true">↓</span></a></div>
+</div>
+<div class="wrap deck">
+<div class="caption"><div class="arrows"><button type="button" aria-label="Previous landscape">←</button><button type="button" aria-label="Next landscape">→</button></div><div aria-live="polite"><small id="count">Scene 01 / 03</small><strong id="place">Icelandic Highlands</strong></div></div>
+<div class="thumbs" role="group" aria-label="Landscape illustrations">
+<button type="button" aria-label="Icelandic Highlands" aria-pressed="true"><img src="highlands840.webp" alt=""></button>
+<button type="button" aria-label="Rock Islands, Palau" aria-pressed="false"><img src="islands840.webp" alt=""></button>
+<button type="button" aria-label="Greenland Icefjord" aria-pressed="false"><img src="ice840.webp" alt=""></button>
+</div></div></section>
+<section class="wrap block split" id="radio">
+<div><p class="tag">Radio Mode</p><h2>The view changes.<br>The music stays.</h2>
+<p>Kodi keeps playing your station. A separate decoder draws silent aerial scenes on your TV, so the screensaver can change the view without taking over the player.</p>
+<a href="https://github.com/ChronoDEV76/AerialRadio/blob/main/docs/DESIGN.md">Explore the decoder design ↗</a></div>
+<div><img class="photo" src="islands840.webp" width="840" height="473" alt="Sunlit forested islands in a turquoise lagoon">
+<div class="stats"><span><b>114</b>Scene references</span><span><b>720p</b>Output size</span><span><b>8 fps</b>Target rate</span></div></div>
+</section>
+<section class="wrap block" id="how">
+<p class="tag">How it works</p><h2>From the first song to the last.</h2>
+<ol><li><b>Start your music</b>Choose a radio station or play music in Kodi.</li><li><b>Let Kodi go idle</b>With Radio Mode enabled, wait for the screensaver to start.</li><li><b>Watch the scenes</b>Landscapes shuffle as your music continues. Slow pans suit the sampled frame rate.</li><li><b>Return to Kodi</b>Press a button on your remote to dismiss the screensaver.</li></ol></section>
+<section class="wrap block" id="compatibility">
+<p class="tag">Compatibility &amp; testing</p><h2>What’s been tested?</h2>
+<dl><dt>V5 prototype</dt><dd>Raspberry Pi 4 · ARM64 · LibreELEC 13 Beta 1 · Kodi 22 RC2</dd><dd>TuneIn continued during Dubai and Grand Canyon clips. A listener confirmed moving jellyfish with music.</dd>
+<dt>Experimental beta</dt><dd>Package 3.0.4~beta1 targets Raspberry Pi 4, LibreELEC 13 and Kodi 22.</dd><dd>Offline tests only. Installation, playback, remote exit and rollback still need device tests.</dd>
+<dt>Other systems</dt><dd>Other boards, operating systems, Kodi versions and FFmpeg layouts</dd><dd>Untested. No broader support is claimed.</dd></dl>
+<p>Catalog checks identified 114 H.264 references. Full playback of every scene remains unverified.</p>
+<a href="https://github.com/ChronoDEV76/AerialRadio/blob/main/docs/TESTING.md">Read the test checklist ↗</a>
+</section>
+<section class="wrap block split" id="install"><div><p class="tag">Installation guide</p><h2>Try the beta.</h2>
+<p>Use a spare test device. Radio Mode requires 64-bit ARM, system Python with Pillow, a RAM mount and compatible FFmpeg libraries. Check the <a href="https://github.com/ChronoDEV76/AerialRadio/blob/main/docs/DESIGN.md">exact requirements</a> first.</p>
+<p class="notice"><strong>Back up Aerial before installing.</strong> Both builds use <code>screensaver.atv4</code>. This ZIP replaces your existing installation. Save the original package and settings separately.</p></div>
+<div><h3>Build and install</h3><p>Follow the <a href="https://github.com/ChronoDEV76/AerialRadio#build-locally">build instructions</a> and verify the checksum. In Kodi, choose <strong>Add-ons → Install from zip file</strong> and select the generated add-on ZIP.</p>
+<p>Under <strong>Settings → Interface → Screensaver</strong>, select Aerial • Radio Mode. Enable Radio Mode (experimental). Leave Force Offline and the optional catalog refresh off.</p>
+<a href="https://github.com/ChronoDEV76/AerialRadio/blob/main/docs/INSTALL.md">Full installation and rollback guide ↗</a></div></section>
+<section id="community" class="community"><div class="wrap">
+<p class="tag">Open source · Community</p><h2>Bring your setup.</h2>
+<p>Help test scene changes, uninterrupted audio and remote exit. Include your board and software versions. Keep personal details and raw logs private.</p>
+<div class="actions"><a class="btn" href="https://github.com/ChronoDEV76/AerialRadio/issues/new?template=device.md">Become a Beta Tester <span aria-hidden="true">↗</span></a>
+<a href="https://github.com/ChronoDEV76/AerialRadio/issues/new">Report an Issue ↗</a></div></div></section>
+</main>
+<footer class="wrap"><div class="foot"><a href="https://github.com/ChronoDEV76/AerialRadio">Source code</a><a href="https://github.com/ChronoDEV76/AerialRadio/blob/main/CONTRIBUTING.md">Contribute on GitHub</a><a href="https://github.com/ChronoDEV76/AerialRadio/issues/new?template=device.md">Submit a Device Test</a><a href="https://github.com/ChronoDEV76">ChronoDEV76</a><a href="#home">Back to top ↑</a></div>
+<p>A community fork of Aerial 3.0.3 by enen92 and contributors. See the <a href="https://github.com/ChronoDEV76/AerialRadio/blob/main/docs/UPSTREAM.md">original project documentation</a> and <a href="https://github.com/ChronoDEV76/AerialRadio/blob/main/LICENSE">GPL-2.0-only license</a>.</p>
+<p>Independent of Apple, Kodi, TuneIn and LibreELEC. Landscape illustrations were generated for this site and do not show Apple footage or Kodi screenshots.</p></footer>
+</body></html>
