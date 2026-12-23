@@ -46,6 +46,16 @@ class ScreensaverPreview(xbmcgui.WindowXMLDialog):
 
 
 def run():
+    if (addon.getSettingBool("radio-mode") and not addon.getSettingBool("force-offline")
+            and not addon.getSettingBool("is_locked")
+            and xbmc.getCondVisibility("Player.HasAudio")
+            and not xbmc.getCondVisibility("Player.HasVideo")):
+        try:
+            from .radio import display
+            display.run()
+        except Exception as exc:
+            xbmc.log("Aerial Radio stopped: " + type(exc).__name__, xbmc.LOGWARNING)
+        return
     if not xbmc.getCondVisibility("Player.HasMedia"):
         if not addon.getSettingBool("is_locked"):
             if addon.getSettingBool("show-notifications"):

@@ -441,3 +441,11 @@ msgstr ""
 msgctxt "#32132"
 msgid "Enable Yosemite"
 msgstr ""
+
+msgctxt "#32133"
+msgid "Radio Mode (experimental)"
+msgstr ""
+
+msgctxt "#32134"
+msgid "Stream silent Aerial scenes during music playback. Requires LibreELEC 13 on Raspberry Pi 4 and online mode."
+msgstr ""

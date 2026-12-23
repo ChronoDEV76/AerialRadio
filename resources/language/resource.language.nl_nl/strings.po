@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: nl_NL\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "#32133"
+msgid "Radio Mode (experimental)"
+msgstr "Radiomodus (experimenteel)"
+
+msgctxt "#32134"
+msgid "Stream silent Aerial scenes during music playback. Requires LibreELEC 13 on Raspberry Pi 4 and online mode."
+msgstr "Stream stille Aerial-beelden tijdens muziek. Vereist LibreELEC 13 op Raspberry Pi 4 en online modus."

@@ -3,6 +3,11 @@
 	<section id="screensaver.atv4">
 		<category id="aerial screensavers" label="32000" help="">
 			<group id="1" label="32032">
+				<setting id="radio-mode" type="boolean" label="32133" help="32134">
+					<level>0</level>
+					<default>false</default>
+					<control type="toggle"/>
+				</setting>
 				<setting id="show-notifications" type="boolean" label="32018" help="">
 					<level>0</level>
 					<default>false</default>
