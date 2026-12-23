@@ -1,4 +1,4 @@
-# Aerial Radio Mode
+# AerialRadio — Radio Mode for Kodi
 
 **Keep the music playing while aerial scenes move across your TV.**
 
@@ -28,7 +28,7 @@ Target for testing: LibreELEC 13 on Raspberry Pi 4, ARM64, Kodi 22, system Pytho
 
 ## Build locally
 
-From a clean checkout of the Radio Mode branch with Git and Python 3.10+:
+From a clean checkout of main with Git and Python 3.10+:
 
 ~~~sh
 python3 -m unittest discover -s tests -v
