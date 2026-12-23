@@ -1,14 +1,32 @@
-# AerialRadio — Radio Mode for Kodi
+# ![AerialRadio](docs/assets/aerialradio.png)
 
-**Keep the music playing while aerial scenes move across your TV.**
+<p align="center"><strong>Turn your TV into a living painting with your favourite music.</strong></p>
 
-[Installation and rollback](docs/INSTALL.md) · [Test matrix](docs/TESTING.md) · [Architecture](docs/DESIGN.md) · [Original Aerial documentation](docs/UPSTREAM.md)
+<p align="center">
+  <a href="https://github.com/ChronoDEV76/AerialRadio/actions/workflows/test.yml"><img alt="Offline tests and Kodi ZIP" src="https://github.com/ChronoDEV76/AerialRadio/actions/workflows/test.yml/badge.svg?branch=main"></a>
+  <a href="LICENSE"><img alt="GPL-2.0-only" src="https://img.shields.io/badge/license-GPL--2.0--only-126878"></a>
+  <a href="docs/TESTING.md"><img alt="Prototype tested on Raspberry Pi 4" src="https://img.shields.io/badge/prototype-Raspberry_Pi_4-126878"></a>
+  <a href="docs/DESIGN.md"><img alt="Target LibreELEC 13 and Kodi 22" src="https://img.shields.io/badge/target-LibreELEC_13_%C2%B7_Kodi_22-164463"></a>
+</p>
 
-Experimental community fork by **ChronoDEV76**, based on [Aerial 3.0.3 by enen92 and contributors](https://github.com/enen92/screensaver.atv4). The Radio Mode prototype ran alongside TuneIn on a Raspberry Pi 4. **This packaged beta still needs device testing.** No affiliation with Apple, Kodi, TuneIn or LibreELEC.
+Play your favourite radio station in Kodi and let the screensaver start. AerialRadio draws silent aerial scenes while Kodi keeps playing your music. Press a remote button to return to Kodi.
 
-## What changes
+**[Installation and rollback](docs/INSTALL.md) · [Test results](docs/TESTING.md) · [How it works](docs/DESIGN.md) · [Report a device test](https://github.com/ChronoDEV76/AerialRadio/issues/new?template=device.md)**
 
-When Kodi starts Aerial during audio playback, Radio Mode displays silent scenes without calling Kodi's media player. It is off by default. With no music playing, Aerial follows its original playback path.
+> [!IMPORTANT]
+> **Experimental beta.** The V5 prototype ran with TuneIn on a Raspberry Pi 4. The packaged beta still needs device testing. It uses the same Kodi ID as Aerial and replaces the installed version.
+
+## One radio session, three scenes
+
+| Dubai | Grand Canyon | Alaskan Jellies |
+| :--- | :--- | :--- |
+| First test clip | Automatic scene change | Regular screensaver playback |
+
+During the V5 trial, Kodi reported active audio through both clips. The listener then confirmed moving jellyfish and uninterrupted music on the TV. Each new session shuffles the catalog.
+
+## Radio Mode
+
+Enable **Radio Mode (experimental)** in Aerial settings. It is off by default. With no music playing, Aerial follows its original playback path.
 
 | Radio Mode | Behavior |
 | --- | --- |
@@ -39,5 +57,7 @@ python3 tools/build.py
 The builder reads committed files only. Install the generated Kodi ZIP, not the GitHub source archive. CI runs offline tests and packaging without publishing.
 
 ## Credits and distribution
+
+Community fork by **ChronoDEV76**, based on [Aerial 3.0.3 by enen92 and contributors](https://github.com/enen92/screensaver.atv4). See the [original documentation](docs/UPSTREAM.md). No affiliation with Apple, Kodi, TuneIn or LibreELEC.
 
 Original Aerial code and Radio Mode changes are under [GPL-2.0-only](LICENSE). Keep original notices. Apple retains rights in its content. No Apple movies are packaged. See [third-party material](docs/DESIGN.md) for catalog and certificate provenance. Review redistribution terms before publishing binaries.
