@@ -21,7 +21,7 @@
 <header><div class="wrap bar">
 <a class="brand" href="#home"><img src="mark.svg" width="38" height="36" alt="">AerialRadio</a>
 <button id="menu" type="button" aria-expanded="false" aria-controls="links">Menu ☰</button>
-<nav id="links" aria-label="Main"><a href="#radio">Radio Mode</a><a href="#how">How It Works</a><a href="#compatibility">Compatibility</a><a href="#community">Community</a></nav>
+<nav id="links" aria-label="Main"><a href="#radio">Radio Mode</a><a href="#how">How It Works</a><a href="#compatibility">Compatibility</a><a href="#v6-preview">V6 Preview</a></nav>
 <a class="git" aria-label="View on GitHub" href="https://github.com/ChronoDEV76/AerialRadio"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.9 2.8 1.4 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6a4.7 4.7 0 0 1 1.3-3.2c-.1-.3-.6-1.6.1-3.3 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 3 .1 3.3a4.7 4.7 0 0 1 1.3 3.2c0 4.7-2.8 5.7-5.5 6 .5.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>View on GitHub <span aria-hidden="true">↗</span></a>
 </div></header>
 <main id="main">
@@ -58,12 +58,18 @@
 <p>Catalog checks identified 114 H.264 references. Full playback of every scene remains unverified.</p>
 <a href="https://github.com/ChronoDEV76/AerialRadio/blob/main/docs/TESTING.md">Read the test checklist ↗</a>
 </section>
-<section class="wrap block split" id="install"><div><p class="tag">Installation guide</p><h2>Try the beta.</h2>
+<section class="wrap block split" id="install"><div><p class="tag">Installation guide</p><h2>Build the experimental 3.0.4 beta.</h2>
 <p>Use a spare test device. Radio Mode requires 64-bit ARM, system Python with Pillow, a RAM mount and compatible FFmpeg libraries. Check the <a href="https://github.com/ChronoDEV76/AerialRadio/blob/main/docs/DESIGN.md">exact requirements</a> first.</p>
-<p class="notice"><strong>Back up Aerial before installing.</strong> Both builds use <code>screensaver.atv4</code>. This ZIP replaces your existing installation. Save the original package and settings separately.</p></div>
+<p class="notice"><strong>Back up Aerial before installing.</strong> The public 3.0.4 beta uses <code>screensaver.atv4</code>. This ZIP replaces your existing installation. Save the original package and settings separately.</p></div>
 <div><h3>Build and install</h3><p>Follow the <a href="https://github.com/ChronoDEV76/AerialRadio#build-locally">build instructions</a> and verify the checksum. In Kodi, choose <strong>Add-ons → Install from zip file</strong> and select the generated add-on ZIP.</p>
 <p>Under <strong>Settings → Interface → Screensaver</strong>, select Aerial • Radio Mode. Enable Radio Mode (experimental). Leave Force Offline and the optional catalog refresh off.</p>
 <a href="https://github.com/ChronoDEV76/AerialRadio/blob/main/docs/INSTALL.md">Full installation and rollback guide ↗</a></div></section>
+<section class="wrap block" id="v6-preview">
+<p class="tag">In development</p><h2>AerialRadio V6 Preview</h2>
+<p>V6 Trial 0.6.8 has been tested on one Raspberry Pi 4 running LibreELEC 13 and Kodi 22 with TuneIn. The trial alternates online Apple Aerial scenes with four silent ESO and NASA clips. It preloads upcoming scenes, offers an optional scene duration limit and saves favorites locally. The trial uses its own Kodi add-on ID.</p>
+<p>The on-device checks covered automatic activation, scene changes and saving favorites. Favorites-only playback and a reported blue screen still need investigation. V6 has no public download yet.</p>
+<div class="actions"><a class="btn" href="https://github.com/ChronoDEV76/AerialRadio/issues/new?template=device.md">Share feedback on GitHub <span aria-hidden="true">↗</span></a></div>
+</section>
 <section id="community" class="community"><div class="wrap">
 <p class="tag">Open source · Community</p><h2>Bring your setup.</h2>
 <p>Help test scene changes, uninterrupted audio and remote exit. Include your board and software versions. Keep personal details and raw logs private.</p>
