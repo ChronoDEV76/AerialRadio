@@ -14,7 +14,7 @@ Play your favourite radio station in Kodi and let the screensaver start. AerialR
 **[Installation and rollback](docs/INSTALL.md) · [Test results](docs/TESTING.md) · [How it works](docs/DESIGN.md) · [Report a device test](https://github.com/ChronoDEV76/AerialRadio/issues/new?template=device.md)**
 
 > [!IMPORTANT]
-> **V6 Preview · In development.** V6 Trial 0.6.8 has been tested on one Raspberry Pi 4 running LibreELEC 13 and Kodi 22 with TuneIn. It mixes Apple Aerial scenes with four silent ESO and NASA clips and adds scene preloading, a duration limit and local favorites. V6 has no public download yet. [Explore the V6 preview](https://chronodev76.github.io/AerialRadio/#v6-preview) · [Share feedback](https://github.com/ChronoDEV76/AerialRadio/issues/new?template=device.md).
+> **V6 Preview · In development.** V6 Trial 0.6.8 has been tested on one Raspberry Pi 4 running LibreELEC 13 and Kodi 22 with TuneIn. It mixes Apple Aerial scenes with four silent ESO and NASA clips and adds scene preloading, a duration limit and local favorites. [Download the local-scene V6 Community Preview 0.6.9](https://github.com/ChronoDEV76/AerialRadio/releases/tag/v6-preview-0.6.9). [Explore the V6 preview](https://chronodev76.github.io/AerialRadio/#v6-preview) · [Share feedback](https://github.com/ChronoDEV76/AerialRadio/issues/new?template=device.md).
 >
 > **Public build · 3.0.4~beta1.** The installation instructions below apply to this experimental build. It uses the same Kodi ID as Aerial and replaces the installed version. Device acceptance for this package is still pending.
 
